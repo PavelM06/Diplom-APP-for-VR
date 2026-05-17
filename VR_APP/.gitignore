@@ -1,0 +1,64 @@
+# ==================== Unity ====================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uilds/
+[Bb]uild/
+[Ll]ogs/
+*.sln
+*.csproj
+*.pidb
+*.userprefs
+*.userproj
+*.unityproj
+*.suo
+*.user
+*.log
+
+# ==================== Unity Meta ====================
+# Раскомментируйте, если не используете контроль версий для метаданных
+# *.meta
+
+# ==================== Operating System ====================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==================== IDE ====================
+.vs/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==================== Python ====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# ==================== Database ====================
+*.db
+*.sqlite
+*.sqlite3
+
+# ==================== Secrets ====================
+config.py
+.env
+*.key
+*.pem
+
+# ==================== Large Files ====================
+*.apk
+*.aab
+*.exe
+*.dmg
+*.pkg
+*.iso

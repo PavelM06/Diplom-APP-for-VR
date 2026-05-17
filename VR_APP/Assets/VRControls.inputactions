@@ -1,0 +1,34 @@
+{
+    "name": "VRControls",
+    "maps": [
+        {
+            "name": "New action map",
+            "id": "bc6d309d-e835-4ab3-add9-a1f7db4655db",
+            "actions": [
+                {
+                    "name": "ToggleInventory",
+                    "type": "Button",
+                    "id": "f0e10d8d-adb7-47b9-8a17-6b4a7a32ba3f",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "129d0225-d134-4337-8bf3-b88a5dc332cd",
+                    "path": "<OculusTouchController>{LeftHand}/primaryButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "ToggleInventory",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
